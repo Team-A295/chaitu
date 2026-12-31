@@ -7,7 +7,7 @@
 const PERSON_NAME = "My Special Person";
 
 // Type your birthday message here
-const DEFAULT_MESSAGE = `Happy Birthday! ❤️
+const DEFAULT_MESSAGE = `Happy Aniverseary! ❤️
 
 I don't know how to put all my feelings into words,
 but I want you to know that you are truly special.
@@ -20,7 +20,7 @@ things this world has to offer.
 
 Today is your day. Keep shining! ✨
 
-Once again, Happy Birthday! ♡`;
+Once again, Happy Aniversary! ♡`;
 
 // ===================================
 // ELEMENTS
@@ -32,7 +32,7 @@ const mainContent = document.getElementById("mainContent");
 const enterBtn = document.getElementById("enterBtn");
 
 const photoUpload = document.getElementById("photoUpload");
-const birthdayPhoto = document.getElementById("birthdayPhoto");
+const aniversaryPhoto = document.getElementById("aniversearyPhoto");
 const photoPlaceholder = document.getElementById("photoPlaceholder");
 
 const messageInput = document.getElementById("messageInput");
@@ -85,9 +85,9 @@ photoUpload.addEventListener("change", function() {
 
     reader.onload = function(event) {
 
-        birthdayPhoto.src = event.target.result;
+       aniversaryPhoto.src = event.target.result;
 
-        birthdayPhoto.style.display = "block";
+        aniversearyPhoto.style.display = "block";
 
         photoPlaceholder.style.display = "none";
 
@@ -97,17 +97,17 @@ photoUpload.addEventListener("change", function() {
 
 });
 
-// ===================================
-// OPEN BIRTHDAY LETTER
-// ===================================
+// ===============================================
+// OPEN ANIVERSARY LETTER WORDS COME FROM MY HEART
+// ===============================================
 
-openLetter.addEventListener("click", function() {
+openMYHEART.addEventListener("click", function() {
 
     const message = messageInput.value.trim();
 
     if (message.length === 0) {
 
-        alert("Please write your birthday message first! ❤️");
+        alert("Please write your Aniversary message first! ❤️");
 
         return;
 
@@ -117,7 +117,7 @@ openLetter.addEventListener("click", function() {
 
     letterOutput.classList.remove("hidden");
 
-    openLetter.textContent = "Your Letter Is Open ♡";
+    openMYHEART.textContent = "Your Letter Is Open ♡";
 
     letterOutput.scrollIntoView({
         behavior: "smooth",
@@ -159,9 +159,9 @@ for (let i = 0; i < 65; i++) {
 // PHOTO ERROR HANDLING
 // ===================================
 
-birthdayPhoto.addEventListener("error", function() {
+aniversearyPhoto.addEventListener("error", function() {
 
-    birthdayPhoto.style.display = "none";
+    aniversearyPhoto.style.display = "none";
 
     photoPlaceholder.style.display = "flex";
 
