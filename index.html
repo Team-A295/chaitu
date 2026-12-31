@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080a12">
+    <meta name="description" content="A special birthday surprise made with love.">
+
+    <title>A Special Birthday Surprise ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+    <div class="stars" id="stars"></div>
+
+    <!-- INTRO SCREEN -->
+
+    <section class="intro-screen" id="intro">
+
+        <div class="intro-content">
+
+            <span class="eyebrow">A LITTLE SOMETHING FOR YOU</span>
+
+            <div class="intro-star">✦</div>
+
+            <h1>
+                Some people<br>
+                make life <em>beautiful.</em>
+            </h1>
+
+            <p>
+                And today, we celebrate one of them.
+            </p>
+
+            <button class="main-btn" id="enterBtn">
+                Discover Your Surprise
+                <span>↗</span>
+            </button>
+
+        </div>
+
+        <div class="intro-footer">
+            MADE WITH LOVE · JUST FOR YOU
+        </div>
+
+    </section>
+
+
+    <!-- MAIN WEBSITE -->
+
+    <main class="main-content hidden" id="mainContent">
+
+        <nav class="navbar">
+            <span class="logo">♡ A LITTLE MAGIC</span>
+            <span class="nav-date">A SPECIAL DAY</span>
+        </nav>
+
+
+        <!-- HERO SECTION -->
+
+        <section class="hero">
+
+            <span class="eyebrow">TODAY IS ALL ABOUT YOU</span>
+
+            <h1>
+                Happy Birthday,
+                <br>
+                <em id="personName">My Special Person</em>
+            </h1>
+
+            <div class="gold-line"></div>
+
+            <p class="hero-text">
+                Another year of your beautiful existence.
+                Another reason for the world to smile.
+            </p>
+
+            <div class="photo-frame">
+
+                <div class="photo-inner">
+
+                    <img
+                        id="birthdayPhoto"
+                        src="images/birthday.jpg"
+                        alt="A special memory"
+                    >
+
+                    <div class="photo-placeholder" id="photoPlaceholder">
+                        <span>✦</span>
+                        <p>Your beautiful memory goes here</p>
+                    </div>
+
+                </div>
+
+                <span class="photo-caption">
+                    A MOMENT TO REMEMBER ♡
+                </span>
+
+            </div>
+
+            <label for="photoUpload" class="upload-btn">
+                + Choose a photo
+            </label>
+
+            <input
+                type="file"
+                id="photoUpload"
+                accept="image/*"
+                hidden
+            >
+
+        </section>
+
+
+        <!-- MESSAGE SECTION -->
+
+        <section class="message-section">
+
+            <span class="eyebrow">WORDS FROM MY HEART</span>
+
+            <h2>
+                A little message<br>
+                <em>for someone special.</em>
+            </h2>
+
+            <p class="message-description">
+                Some feelings deserve more than ordinary words.
+            </p>
+
+            <div class="letter-card">
+
+                <div class="letter-top">
+                    <span>✦</span>
+                    <span>A LETTER FOR YOU</span>
+                    <span>✦</span>
+                </div>
+
+                <div class="letter-icon">✉</div>
+
+                <h3>Something I wanted to tell you...</h3>
+
+                <textarea
+                    id="messageInput"
+                    placeholder="Write your beautiful birthday wishes here..."
+                ></textarea>
+
+                <button class="main-btn letter-btn" id="openLetter">
+                    Open My Letter ♡
+                </button>
+
+                <div id="letterOutput" class="letter-output hidden">
+
+                    <div class="output-line"></div>
+
+                    <p id="finalMessage"></p>
+
+                    <div class="signature">
+                        With lots of love,
+                        <br>
+                        <em>Someone who wishes you the best ♡</em>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL SECTION -->
+
+        <section class="final-section">
+
+            <div class="final-star">✧</div>
+
+            <h2>
+                May your life always<br>
+                be filled with <em>magic.</em>
+            </h2>
+
+            <p>
+                Keep smiling. Keep shining.
+                Never forget how special you are.
+            </p>
+
+            <span class="final-heart">♡</span>
+
+            <p class="final-caption">
+                HAPPY BIRTHDAY · FOREVER SPECIAL
+            </p>
+
+        </section>
+
+
+        <footer>
+            CREATED WITH ♡ AND A LITTLE MAGIC
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
